@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Model weights (too large for git — download from Colab)
+*.pt
+*.pth
+*.onnx
+
+# Environment
+.env
+!.env.example
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+ml/data/
+ml/rdd2022*/
+
+# Misc
+*.log
+.DS_Store
